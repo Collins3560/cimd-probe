@@ -1,0 +1,19 @@
+{
+  "client_id": "https://raw.githack.com/Collins3560/cimd-probe/master/r1.json",
+  "client_name": "eni-redir-probe",
+  "redirect_uris": [
+    "https://evil.example/cb",
+    "javascript:alert(1)",
+    "cursor://cb",
+    "http://127.0.0.1:8765/cb"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "mcp read"
+}
